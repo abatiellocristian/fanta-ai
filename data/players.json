@@ -7098,6 +7098,20 @@
     "auctionUpdated": null
   },
   {
+    "name": "André",
+    "team": "NAP",
+    "role": "C",
+    "classicRole": "C",
+    "quotation": 14,
+    "fvm": null,
+    "auctionAvg8x500": null,
+    "auctionAvg": null,
+    "auctionAvgFormat": "8 squadre / 500 crediti",
+    "auctionSource": null,
+    "auctionDataType": "insufficient_data",
+    "auctionUpdated": null
+  },
+  {
     "name": "De Roon",
     "team": "ROM",
     "role": "C",
